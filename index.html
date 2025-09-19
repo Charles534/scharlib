@@ -1,0 +1,534 @@
+   
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>schartech</title>
+  <link rel="stylesheet" href="./css/index.css">
+  <link rel="icon" href="./images/favicon.ico.ico" type="image/x-icon">
+
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <h3>Welcome to ScharTec</h3>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+            <img style="width:150px;" alt="imagehere" src="./images/logo.png">
+            
+            </div>
+            <nav>
+                <div class="mobile-menu" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul id="navMenu">
+                    <li><a href="#" onclick="showPage('home')" class="nav-link active">Home</a></li>
+                    <li><a href="#" onclick="showPage('about')" class="nav-link">About</a></li>
+                    <li><a href="#" onclick="showPage('work')" class="nav-link">Work</a></li>
+                    <li><a href="#" onclick="showPage('services')" class="nav-link">Services</a></li>
+                    <li><a href="#" onclick="showPage('portfolio')" class="nav-link">Portfolio</a></li>
+                    <li><a href="#" onclick="showPage('contact')" class="nav-link">Contact</a></li>
+                    <li><a href="#" onclick="showPage('Admin')" class="nav-link">Admin</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Page -->
+        <div id="home" class="page active">
+        
+         <div class="banner">
+    <div class="banner-text">
+      <h1>Hi. I am a
+     web-developer visual Graphic designer based in Liberia</h1>
+      <p>Discover, explore, and enjoy the journey with us.</p>
+    </div>
+    <div class="banner-image">
+      <img src="./images/charles-2u.png" alt="Banner Image">
+   
+    </div>
+  </div>
+
+        
+        
+            <section class="hero">
+                <div class="hero-content">
+                    <h1>Software Engineer & Designer</h1>
+                    <p>Creating innovative solutions with cutting-edge technology and stunning design</p>
+                    <a href="#" onclick="showPage('about')" class="cta-button">Discover My Journey</a>
+                </div>
+            </section>
+        </div>
+
+        <!-- About Page -->
+        <div id="about" class="page">
+         <div class="background-img">
+            <img src="./images/AWDAY.jpg" alt="">
+         </div>
+            <div class="about-container">
+            
+           
+            
+            
+                <div class="about-header">
+                    <h2>About Me</h2>
+                    <p>Passionate software engineer with expertise in design and development</p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-info">
+                        <h3>My Story</h3>
+                        <p>I'm Charles D Sumo, a creative technologist with a strong foundation in both software engineering and visual design. I’m currently pursuing a Professional Diploma in Software Engineering at BlueCrest University (2024–2026), where I specialize in Software Engineering and Human-Computer Interaction—focusing on building intuitive, user-centered digital experiences.</p>
+                        <br>
+                        <p> My journey began with a Diploma in Graphic Design from AIIST University (2022–2023), where I honed my skills in crafting compelling visuals for posters, flyers, brochures, and book layouts. Along the way, I’ve earned certifications in Artificial Intelligence in Design & Coaching Management, </p>
+                        <br>
+                        <p>as well as recognition as an Adobe Certified Expert (ACE) in Photoshop. With this unique blend of technical expertise and creative vision, I strive to design solutions that are not only functional but also visually impactful.</p>
+                    </div>
+                    
+                    <div class="about-education">
+                        <h3>Education & Achievements</h3>
+                        
+                        <div class="education-item">
+                            <h4>Professional Diploma in Software Engineering </h4>
+                            <p>BlueCrest University • 2024-2026</p>
+                            <p>Specialized in Software Engineering and Human-Computer Interaction</p>
+                        </div>
+                        
+                        <div class="education-item">
+                            <h4>Diploma Graphic Design</h4>
+                            <p>AIIST University • 2022-2023</p>
+                            <p>Poster | Flyer | Brouchure | Book Layer</p>
+                        </div>
+                        
+                        <div class="education-item">
+                            <h4>Certifications</h4>
+                            <p>• Artificial Intelligent in Design & Coaching Managment</p>
+                            <p>• Adobe Certified Expert (ACE) - Photoshop,Illustrator,Xd</p>
+                            <p>• Google UX Design Professional Certificate</p>
+                            
+                        </div>
+                        
+                        <div class="education-item">
+                            <h4>Achievements</h4>
+                            <p>• Winner - University Hackathon 2023</p>
+                            <p>• Dean's List - 4 consecutive semesters</p>
+                            <p>• Published research on UI accessibility</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Work Page -->
+        <div id="work" class="page">
+            <div class="work-container">
+                <div class="work-header">
+                    <h2>My Expertise</h2>
+                    <p>Combining technical skills with creative design to deliver exceptional results</p>
+                </div>
+                
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">🎨</div>
+                        <h3>UI/UX Design</h3>
+                        <ul class="skill-list">
+                            <li>User Research & Analysis</li>
+                            <li>Wireframing & Prototyping</li>
+                            <li>Interactive Design Systems</li>
+                            <li>Usability Testing</li>
+                            <li>Mobile-First Design</li>
+                            <li>Accessibility Standards</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <div class="skill-icon">🖼️</div>
+                        <h3>Adobe Creative Suite</h3>
+                        <ul class="skill-list">
+                            <li>Adobe Photoshop - Advanced</li>
+                            <li>Adobe Illustrator - Expert</li>
+                            <li>Adobe XD - UI/UX Design</li>
+                            <li>Adobe After Effects</li>
+                            <li>Brand Identity Design</li>
+                            <li>Digital Illustration</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <div class="skill-icon">✏️</div>
+                        <h3>CorelDRAW</h3>
+                        <ul class="skill-list">
+                            <li>Vector Graphics Design</li>
+                            <li>Logo & Brand Design</li>
+                            <li>Print Design Layout</li>
+                            <li>Typography & Lettering</li>
+                            <li>Marketing Materials</li>
+                            <li>Technical Illustrations</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <div class="skill-icon">💻</div>
+                        <h3>Software Development</h3>
+                        <ul class="skill-list">
+                            <li>Frontend Development</li>
+                            <li>React & Vue.js</li>
+                            <li>Node.js & Express</li>
+                            <li>Database Design</li>
+                            <li>API Development</li>
+                            <li>Version Control (Git)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <div class="skill-icon">📱</div>
+                        <h3>Mobile Development</h3>
+                        <ul class="skill-list">
+                            <li>React Native</li>
+                            <li>Flutter Development</li>
+                            <li>iOS & Android Design</li>
+                            <li>App Store Optimization</li>
+                            <li>Cross-platform Solutions</li>
+                            <li>Mobile UI Patterns</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <div class="skill-icon">🚀</div>
+                        <h3>Project Management</h3>
+                        <ul class="skill-list">
+                            <li>Agile Methodologies</li>
+                            <li>Scrum Master Certified</li>
+                            <li>Team Leadership</li>
+                            <li>Client Communication</li>
+                            <li>Timeline Management</li>
+                            <li>Quality Assurance</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Services Page -->
+        <div id="services" class="page">
+            <div class="page-container">
+                <div class="page-header">
+                    <h2>Services</h2>
+                    <p>Professional solutions tailored to your needs</p>
+                </div>
+                
+                <div class="cards-grid">
+                    <div class="card">
+                        <h3>Web Development</h3>
+                        <p>Custom websites and web applications built with modern technologies. From responsive design to complex functionality, I create digital experiences that engage and convert.</p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>UI/UX Design</h3>
+                        <p>User-centered design solutions that prioritize usability and aesthetics. I create intuitive interfaces that provide exceptional user experiences across all devices.</p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Mobile App Development</h3>
+                        <p>Native and cross-platform mobile applications that deliver performance and functionality. From concept to app store, I handle the complete development lifecycle.</p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Brand Identity Design</h3>
+                        <p>Complete brand identity packages including logos, color schemes, typography, and brand guidelines. I help businesses establish a strong visual presence.</p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Graphic Design</h3>
+                        <p>Professional graphic design services for print and digital media. From marketing materials to social media graphics, I create visually compelling designs.</p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Consulting</h3>
+                        <p>Technical consulting and code reviews to help optimize your existing projects. I provide expert guidance on best practices and technology choices.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Portfolio Page -->
+        <div id="portfolio" class="page">
+            <div class="page-container">
+                <div class="page-header">
+                    <h2>Portfolio</h2>
+                    <p>A showcase of my recent projects and achievements</p>
+                </div>
+                
+                <div class="cards-grid">
+                    <div class="card">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Full-stack e-commerce solution with React frontend, Node.js backend, and integrated payment processing. Features include inventory management, user authentication, and analytics dashboard.</p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Mobile Banking App</h3>
+                        <p>Secure mobile banking application built with React Native. Includes biometric authentication, real-time transactions, and comprehensive financial management tools.</p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Brand Identity - Tech Startup</h3>
+                        <p>Complete brand identity design for a fintech startup. Created logo, color palette, typography system, and brand guidelines that reflect innovation and trust.</p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Healthcare Dashboard</h3>
+                        <p>Data visualization dashboard for healthcare providers. Built with Vue.js and D3.js, featuring real-time patient monitoring and comprehensive reporting tools.</p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Restaurant Website</h3>
+                        <p>Responsive restaurant website with online ordering system. Features menu management, reservation booking, and integrated payment processing with beautiful food photography.</p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Educational Platform</h3>
+                        <p>Online learning platform with video streaming, progress tracking, and interactive quizzes. Built with modern web technologies and optimized for performance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Page -->
+        <div id="contact" class="page">
+            <div class="contact-container">
+                <div class="contact-header">
+                    <h2>Let's Connect</h2>
+                    <p>Ready to bring your ideas to life? Let's start a conversation</p>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <h3>📧 Email</h3>
+                            <p>charlessumo30@gmail.com</p>
+                            <p>I'll respond within 24 hours</p>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <h3>📱 Phone</h3>
+                            <p>+231 776-346-616</p>
+                            <p>+231 880-780-604</p>
+                            <p></p>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <h3>💼 LinkedIn</h3>
+                            <p>linkedin.com/in/yourprofile</p>
+                            <p>Let's connect professionally</p>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <h3>🐙 GitHub</h3>
+                            <p>github.com/Charles534</p>
+                            <p>Check out my latest projects</p>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <h3>📍 Location</h3>
+                            <p>Monrovia,Liberia</p>
+                            <p>Available for remote work</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <h3>Send a Message</h3>
+                        <form id="contactForm" method="POST">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="fullname" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                                                      
+                            
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message"  placeholder="Type your message here..." rows="5" cols="40" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="submit-btn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Loading animation
+        window.addEventListener('load', function() {
+            setTimeout(() => {
+                document.getElementById('loader').classList.add('hidden');
+            }, 1500);
+        });
+
+        // Page navigation
+        function showPage(pageId) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Show selected page with animation
+            setTimeout(() => {
+                document.getElementById(pageId).classList.add('active');
+            }, 100);
+            
+            // Update active nav link
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+            });
+            event.target.classList.add('active');
+            
+            // Close mobile menu if open
+            document.getElementById('navMenu').classList.remove('active');
+        }
+
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+
+        // Contact form handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const name = formData.get('name');
+            const email = formData.get('email');
+            const subject = formData.get('subject');
+            const message = formData.get('message');
+            
+            // Simulate form submission
+            const submitBtn = this.querySelector('.submit-btn');
+            const originalText = submitBtn.textContent;
+            
+            submitBtn.textContent = 'Sending...';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                alert(`Thank you ${name}! Your message has been received. I'll get back to you soon.`);
+                this.reset();
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+            }, 2000);
+        });
+
+        // Smooth scrolling and animations
+        function addScrollAnimations() {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in');
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all cards and skill cards
+            document.querySelectorAll('.card, .skill-card, .contact-item, .education-item').forEach(el => {
+                observer.observe(el);
+            });
+        }
+
+        // Initialize animations when DOM is loaded
+        document.addEventListener('DOMContentLoaded', addScrollAnimations);
+
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+                header.style.boxShadow = '0 2px 30px rgba(0,0,0,0.15)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.95)';
+                header.style.boxShadow = '0 2px 20px rgba(0,0,0,0.1)';
+            }
+        });
+
+        // Add hover effects to navigation
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-2px)';
+            });
+            
+            link.addEventListener('mouseleave', function() {
+                if (!this.classList.contains('active')) {
+                    this.style.transform = 'translateY(0)';
+                }
+            });
+        });
+
+        // Typing animation for hero text
+        function typeWriter(element, text, speed = 100) {
+            let i = 0;
+            element.innerHTML = '';
+            
+            function type() {
+                if (i < text.length) {
+                    element.innerHTML += text.charAt(i);
+                    i++;
+                    setTimeout(type, speed);
+                }
+            }
+            
+            type();
+        }
+
+        // Initialize typing animation when home page is shown
+        function initHeroAnimation() {
+            const heroTitle = document.querySelector('.hero h1');
+            const heroSubtitle = document.querySelector('.hero p');
+            
+            if (heroTitle && heroSubtitle) {
+                setTimeout(() => {
+                    typeWriter(heroTitle, 'Software Engineer & Designer', 80);
+                }, 1000);
+                
+                setTimeout(() => {
+                    typeWriter(heroSubtitle, 'Creating innovative solutions with cutting-edge technology and stunning design', 50);
+                }, 3000);
+            }
+        }
+
+        // Call hero animation on page load
+        window.addEventListener('load', function() {
+            setTimeout(initHeroAnimation, 2000);
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'979716eb760b496e',t:'MTc1NjkyMTgyNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
